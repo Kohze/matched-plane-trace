@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: Please cite the research preprint using the authors and title below.
+message: Please cite this published research report using the preferred citation below.
 title: Matched-plane observations and the Wilson trace defect
 authors:
 - given-names: Robin
@@ -9,10 +9,10 @@ authors:
 - given-names: Samuel
   family-names: Schmidt
   affiliation: Vaionex Corporation and Cornell University
-version: 1.1.0
-date-released: '2026-12-21'
+version: 1.1.1
+date-released: '2026-12-22'
 repository-code: https://github.com/Kohze/matched-plane-trace
-url: https://github.com/Kohze/matched-plane-trace/releases/tag/v1.1.0
+url: https://github.com/Kohze/matched-plane-trace/releases/tag/v1.1.1
 abstract: We express a Wilson trace defect through matched Gaussian observations on opposite spatial planes. The formula integrates posterior cross covariances. We bound the low-precision contribution for isotropic SU(2) Wilson cubes, give a separate shared-sign example and estimate the high-precision remainder.
 keywords:
 - Wilson lattice gauge theory
@@ -20,7 +20,7 @@ keywords:
 - posterior covariance
 - Gaussian observations
 preferred-citation:
-  type: unpublished
+  type: report
   title: Matched-plane observations and the Wilson trace defect
   authors:
   - given-names: Robin
@@ -32,5 +32,5 @@ preferred-citation:
     affiliation: Vaionex Corporation and Cornell University
   year: 2026
   month: 12
-  url: https://github.com/Kohze/matched-plane-trace/releases/download/v1.1.0/MatchedPlane.pdf
-  notes: Research preprint, standard LaTeX edition.
+  url: https://github.com/Kohze/matched-plane-trace/releases/download/v1.1.1/MatchedPlane.pdf
+  notes: Research report published by the authors on 22 December 2026. Version 1.1.1.

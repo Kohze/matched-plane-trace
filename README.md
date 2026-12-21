@@ -1,12 +1,12 @@
 # Matched-plane observations and the Wilson trace defect
 
+**Published research report** · 22 December 2026 · 7 pages · v1.1.1
+
 **Robin Gounder** (Vaionex Corporation) and **Samuel Schmidt** (Vaionex Corporation and Cornell University)
 
 Correspondence may be sent to [robin@vaionex.com](mailto:robin@vaionex.com).
 
-Research preprint · 21 December 2026 · 7 pages
-
-[Read the PDF](https://github.com/Kohze/matched-plane-trace/releases/download/v1.1.0/MatchedPlane.pdf) · [LaTeX source](MatchedPlane.tex) · [BibTeX](MatchedPlane.bib) · [Source package](https://github.com/Kohze/matched-plane-trace/releases/download/v1.1.0/MatchedPlane-source.zip) · [Release](https://github.com/Kohze/matched-plane-trace/releases/tag/v1.1.0)
+[Read the PDF](MatchedPlane.pdf) · [LaTeX source](MatchedPlane.tex) · [BibTeX](MatchedPlane.bib) · [Source archive](https://github.com/Kohze/matched-plane-trace/releases/download/v1.1.1/MatchedPlane-source.zip) · [Immutable release](https://github.com/Kohze/matched-plane-trace/releases/tag/v1.1.1) · [Zenodo](https://zenodo.org/records/25505276)
 
 ## Result and scope
 
@@ -26,16 +26,18 @@ The [Lean source](MatchedPlane.lean) and [verification record](verification.txt)
 
 A TeX distribution with pdfLaTeX, Latin Modern, the AMS packages, mathtools, geometry, hyperref, microtype, booktabs and TikZ suffices for the paper. Formal checks use Lean 4.34.1 with the mathlib revision pinned in the package. They cover selected results. A complete formalization of the manuscript remains open.
 
-## Files and history
+## Publication and verification
 
-This edition is also part of the [21 December collection](https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/tag/lattice-gauge-papers-2026-12-21). The collection and this paper release use identical PDFs and LaTeX sources. An [earlier edition](https://github.com/Kohze/matched-plane-trace/releases/tag/v1.0.0) remains available. This revision preserves the earlier project files, including its original figures or graphic-generation tools. The paper now uses monochrome tables. For the earlier build instructions and the project history see the [original guide](https://github.com/Kohze/matched-plane-trace/blob/v1.0.0/README.md).
+The authors published this report on 22 December 2026. This edition updates the publication details, citations and archival links. The mathematical results are unchanged from the [previous GitHub edition](https://github.com/Kohze/matched-plane-trace/releases/tag/v1.1.0).
 
-The [repository manifest](SHA256SUMS) covers tracked files other than itself. The manifest on the release page covers the individual downloads. The source package has a separate manifest, and includes the paper as it appears in the collection. Run the following to verify the GitHub release attestation.
+Compile MatchedPlane.tex three times with pdfLaTeX. The archive includes the PDF, source, citation files and supporting material. See [CITATION.cff](CITATION.cff) for the preferred citation.
+
+The repository and the release each have their own SHA256SUMS file. The source archive includes a manifest for its contents. To verify the GitHub release attestation, run
 
 ```sh
-gh release verify v1.1.0 --repo Kohze/matched-plane-trace
+gh release verify v1.1.1 --repo Kohze/matched-plane-trace
 ```
 
 ## Disclosure
 
-OpenAI tools assisted with mathematical development, computation and manuscript preparation. The original disclosures and qualifications are retained in the papers. These are research preprints. Independent mathematical review and assessment of priority remain outstanding.
+OpenAI tools assisted with mathematical development, computation and manuscript preparation. The report describes this assistance. Independent mathematical review and assessment of priority remain pending.

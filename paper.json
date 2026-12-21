@@ -19,7 +19,7 @@
       ]
     }
   ],
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "abstract": "We express a Wilson trace defect through matched Gaussian observations on opposite spatial planes. The formula integrates posterior cross covariances. We bound the low-precision contribution for isotropic SU(2) Wilson cubes, give a separate shared-sign example and estimate the high-precision remainder.",
   "scope": "The intermediate precision range remains open. The finite examples and selected algebraic identities leave the full analytic problem unresolved.",
   "keywords": [
@@ -31,17 +31,17 @@
   "pages": 7,
   "pdf": {
     "path": "MatchedPlane.pdf",
-    "sha256": "d9efc0894825c77c104dc966b6b4f7a3a8b4366b07b5f1efafa5327355b2f903",
-    "bytes": 356764
+    "sha256": "24fbf698605c42015796c41ef5e5d596b60a0693e806dc470491adcefe4814c0",
+    "bytes": 355699
   },
   "tex": {
     "path": "MatchedPlane.tex",
-    "sha256": "6b7f771cbfd683e9923bf298f5a6c98c14ca9573889b3d30660731c8e8b4d29d",
-    "bytes": 20179
+    "sha256": "4451610af41c6eff064909a5720b6ede396f073aa635f9cb9210aba63efe7faa",
+    "bytes": 20224
   },
-  "pdf_url": "https://github.com/Kohze/matched-plane-trace/releases/download/v1.1.0/MatchedPlane.pdf",
-  "tex_url": "https://github.com/Kohze/matched-plane-trace/releases/download/v1.1.0/MatchedPlane.tex",
-  "source_directory": "https://github.com/Kohze/matched-plane-trace/tree/v1.1.0",
+  "pdf_url": "https://github.com/Kohze/matched-plane-trace/releases/download/v1.1.1/MatchedPlane.pdf",
+  "tex_url": "https://github.com/Kohze/matched-plane-trace/releases/download/v1.1.1/MatchedPlane.tex",
+  "source_directory": "https://github.com/Kohze/matched-plane-trace/tree/v1.1.1",
   "computations": [
     {
       "program": "benchmarks.py",
@@ -50,14 +50,17 @@
     }
   ],
   "earlier_edition": {
-    "url": "https://github.com/Kohze/matched-plane-trace/releases/tag/v1.0.0",
-    "pdf_sha256": "7003e80d980a62d1ffddd202b2e74d4d41e5e6e555ce64533cbe12d97a2dd962",
-    "tex_sha256": "55e8a4f5eb5d26caa2dc49a5bfe12c20a52b993e228c64b0612cb3de4c58cea7",
-    "commit": "bc9621c029d83df58e072b8f1e0ac84d3b3dc40f"
+    "url": "https://github.com/Kohze/matched-plane-trace/releases/tag/v1.1.0",
+    "pdf_sha256": "d9efc0894825c77c104dc966b6b4f7a3a8b4366b07b5f1efafa5327355b2f903",
+    "tex_sha256": "6b7f771cbfd683e9923bf298f5a6c98c14ca9573889b3d30660731c8e8b4d29d",
+    "commit": "f2772cc1d6662ef5e2f62104a35d5295985b3ffe"
   },
   "proof_project": ".",
   "citation": "MatchedPlane.bib",
-  "release": "https://github.com/Kohze/matched-plane-trace/releases/tag/v1.1.0",
-  "version": "v1.1.0",
-  "collection": "https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/tag/lattice-gauge-papers-2026-12-21"
+  "release": "https://github.com/Kohze/matched-plane-trace/releases/tag/v1.1.1",
+  "version": "v1.1.1",
+  "status": "published",
+  "resource_type": "report",
+  "zenodo": "https://zenodo.org/records/25505276",
+  "revision_note": "Published research report. The publication details, citations and archival links have been updated. The mathematical results are unchanged."
 }
