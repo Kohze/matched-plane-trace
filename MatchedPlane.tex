@@ -1,39 +1,50 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=15pt]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{amsmath,amsthm,amssymb,newtxtext,newtxmath,microtype}
-\usepackage{fancyhdr,graphicx,xcolor,booktabs}
-\definecolor{ink}{HTML}{123D59}
-\definecolor{jade}{HTML}{086A63}
-\usepackage[colorlinks=true,urlcolor=jade,citecolor=jade,linkcolor=ink,pdfauthor={Robin Gounder and Samuel Schmidt},pdftitle={Matched-plane observations and the Wilson trace defect}]{hyperref}
-\pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\small\color{ink}Gounder and Schmidt}\fancyhead[R]{\small\color{ink}Matched-plane observations}
-\fancyfoot[L]{\footnotesize\color{ink}Preprint \quad 21 December 2026 \quad v1.0.0}
-\fancyfoot[R]{\small\thepage}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=27mm,top=27mm,bottom=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,microtype}
+\usepackage[hidelinks,bookmarksopen=false,pdfencoding=auto]{hyperref}
+\hypersetup{
+    pdftitle={Matched-plane observations and the Wilson trace defect},
+    pdfauthor={Robin Gounder and Samuel Schmidt},
+    pdfsubject={Research preprint, 21 December 2026},
+    pdfkeywords={Wilson lattice gauge theory, transfer operators, posterior covariance, Gaussian observations}
+}
+\allowdisplaybreaks[2]
+\emergencystretch=2em
+\raggedbottom
+\widowpenalty=8000
+\clubpenalty=8000
+\displaywidowpenalty=8000
+\setlength{\emergencystretch}{3em}
 \newcommand{\E}{\mathbb E}
 \newcommand{\R}{\mathbb R}
 \newcommand{\SU}{\mathrm{SU}(2)}
 \newcommand{\tr}{\operatorname{tr}}
 \newcommand{\Cov}{\operatorname{Cov}}
-\newcommand{\sect}[1]{\section[#1]{\color{ink}#1}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{prop}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
-\setlength{\parindent}{1.2em}
-\setlength{\parskip}{3pt}
-\raggedbottom
+
+\title{Matched-plane observations and the Wilson trace defect}
+\author{Robin Gounder\textsuperscript{1} and Samuel Schmidt\textsuperscript{1,2}\\[4pt]
+{\small\textsuperscript{1}Vaionex Corporation}\\[2pt]
+{\small\textsuperscript{2}Cornell University}\\[2pt]
+{\small\textit{Correspondence}\quad\href{mailto:robin@vaionex.com}{robin@vaionex.com}}}
+\date{21 December 2026}
 \begin{document}
-\thispagestyle{plain}
-\noindent{\small\sffamily\bfseries\color{jade} LATTICE GAUGE THEORY \quad / \quad PREPRINT \quad / \quad 21 DECEMBER 2026}
-\par\vspace{11pt}
-\noindent{\LARGE\bfseries\color{ink}Matched-plane observations and the\\[4pt] Wilson trace defect\par}
-\vspace{7pt}
-\noindent{\large Robin Gounder and Samuel Schmidt}\hfill{\small Version 1.0.0}
-\par\vspace{8pt}\hrule\vspace{5pt}
-\noindent\textbf{Abstract.}
+\maketitle
+
+\begin{abstract}
 We recover a short-period partition function from the joint density of two opposite spatial planes in a periodic cube. Applying the same Gaussian reading to both planes expresses the logarithmic trace defect as an integral of posterior cross covariances. For $\SU$ we show that the contribution up to precision $c n^{-3/4}$ vanishes on isotropic Wilson cubes as side length $n$ and inverse coupling $\beta$ tend to infinity. A spatially symmetric, separately gauge-invariant example with a shared sign retains a positive contribution at this scale. We bound the high-precision remainder as well. The intervening range remains uncontrolled.
 
-\sect{The trace on a diagonal}
+\medskip
+\noindent\textit{Keywords.} Wilson lattice gauge theory, transfer operators, posterior covariance, Gaussian observations.
+\end{abstract}
+
+\section{The trace on a diagonal}
 Fix an even side $n=2L\ge8$, write $V=n^3$ and $N=3V$, and take a spatial three-torus with one positively oriented link per coordinate direction at each vertex. Write $dx$ for product Haar probability on the links. Our Wilson weight in four dimensions is $\exp(\beta\sum_P W_P)$, where $W_P$ is half the fundamental trace of the ordered $\SU$ plaquette product. The four directions have identical couplings. We identify $\SU$ with the unit quaternions in $\R^4$.
 
 Let $T$ denote the positive time transfer with spatial half weights and the gauge projection \cite{luscher}. Write $K$ for the kernel of $T^L$ and $Z(s)=\tr T^s$. Keep the spatial side and action fixed when changing the time period. Gluing the two length-$L$ arcs gives the joint plane density and defect
@@ -48,8 +59,7 @@ For a general continuous, strictly positive, symmetric positive semidefinite pro
 \]
 In (1), $A_*=Z(L)/\sqrt{Z(2L)}$ and $D_*=D_L$. The full trace loss is $1-e^{-D_L}$. Smallness of this loss at a suitable physical scale motivates the calculation. We prove finite-volume estimates and do not obtain a continuum mass gap.
 
-\newpage
-\sect{Matching observations}
+\section{Matching observations}
 \paragraph{One coordinate at a time.}
 For a common order of links on both planes let $p_k(u,v)$ be the marginal density of the first $k$ links, $A_k=\int\sqrt{p_k(u,u)}\,du$ and $d\lambda_k=\sqrt{p_k(u,u)}\,du/A_k$. Marginalizing the two copies preserves positive semidefiniteness by integration of Gram vectors. For the next link put
 \[
@@ -88,8 +98,7 @@ For the Wilson kernel in (1), $0\le D_L-D(t)\le48\beta N/t$.
 \end{theorem}
 The trace sums over matching links. All other readings enter the posterior. Gaussian information identities such as \cite{gsv} motivate differentiating in precision. Here the functional is the square root of a diagonal density and the averaging law is $\lambda_t$.
 
-\newpage
-\sect{Proof of Theorem \ref{th:main}}
+\section{Proof of Theorem \ref{th:main}}
 \paragraph{Differentiation.}
 For $\mathcal L=\Delta-z\cdot\nabla$ we have $2t\partial_t h_t=-\mathcal L h_t$. Put
 $J=(\mathcal L_z+\mathcal L_w)F_t|_{w=z}$ and $M=\sum_i\partial_{z_i}\partial_{w_i}F_t|_{w=z}$.
@@ -114,8 +123,8 @@ Hence $\E[|U-U'|^2|U]=2(1-a)$ for every input. At fixed volume the right side of
 
 \paragraph{Wilson remainder.}
 Set $r=K(x',x')/K(x,x)$, $\ell=\log(K(x,x')/K(x,x))$. Haar stationarity gives $\E r=1$ since $\pi(dx)=K(x,x)dx/Z(L)$. Jensen in (4) implies $\log(A(t)/A_*)\ge2\E\ell-\E\log r\ge2\E\ell$. For fixed $x,x'$ compare the path integral for $K(x,x')$ with that for $K(x,x)$ by Jensen under the latter bridge. Only the final plane changes. In any affected plaquette the replaced links are distinct. Their independent conditional averages multiply its half trace by $a^j$ for $j$ replacements, costing at most $j(1-a)$. Each final link occurs in four spatial plaquettes with half weight and one temporal plaquette with full weight. Thus $\E\ell\ge-12\beta N/t$, proving the claimed bound.\hfill$\square$
-\newpage
-\sect{A low-precision bound from gauge symmetry}
+
+\section{A low-precision bound from gauge symmetry}
 \begin{theorem}\label{th:small}
 Suppose $p$ is as in Section 1 with separate gauge invariance. Write
 \[
@@ -153,7 +162,6 @@ Let $g$ be the single-plane noisy density and $p_0$ the product of the two margi
 \]
 Families with a component of size at least five cost at most $2qHe^H$ by marking one such component. Every remaining nonempty family consists of $k$ vertex-disjoint elementary squares, since $n\ge8$.
 
-\newpage
 Average the gauge rotations on each plane separately. The resulting product average $\Phi(X,Y)$ depends only on the $k$ holonomies on each plane up to conjugation. In fact gauge fixing three edges per square leaves only its closing edge free. Since the marginals agree, under the difference of expectations we may replace $\Phi$ by
 \[
  \Phi(X,Y)-\Phi(I,Y)-\Phi(X,I)+\Phi(I,I).
@@ -171,7 +179,7 @@ For $S=\sum_P(1-W_P)$ on all $6n^4$ spacetime plaquettes, nonnegativity of relat
 \]
 The weak-coupling conclusion of the abstract follows without prescribing the relative rates of growth of $\beta$ and $n$.
 
-\sect{A shared sign at the threshold}
+\section{A shared sign at the threshold}
 \begin{prop}
 There exist continuous, strictly positive, separately gauge-invariant joint densities with the spatial symmetries of the cube, of the form $p=K^2/\int K^2$ with $K$ positive semidefinite, for which $D_*\le\log 2$ and $\liminf_{n\to\infty}D(c\,n^{-3/4})>0$ for every fixed $c>0$.
 \end{prop}
@@ -181,7 +189,6 @@ Place $J=V/4$ disjoint elementary squares in one orientation, at even values of 
 \]
 For a fixed placement, the selected four-link blocks and the remaining single links are mutually independent. Every proper subset of a block has product Haar law. Hence unselected squares have mean zero, selected ones have mean $\sigma\alpha/4$ by the second moment of one coordinate on the unit three-sphere.
 
-\newpage
 Let $a=\int\sqrt{\rho_+\rho_-}$ and take the rank-two kernel
 \[
  K(x,y)=\sum_{\sigma=\pm1}\sqrt{\rho_\sigma(x)\rho_\sigma(y)},\qquad
@@ -211,12 +218,30 @@ For $0<u<T_1$ with $q(u)<1$, combine (3) and (5) to obtain the Wilson bound
  +\int_u^{T_1}D'(t)\,dt+\frac{48\beta N}{T_1}.
 \]
 The first term vanishes at the stated low precision and the last vanishes for $T_1/(\beta N)\to\infty$. Neither estimate bounds the intervening integral uniformly in the scaling limit. An order-one contribution there remains possible.
-\newpage
-\sect{Checks and reproducibility}
-\begin{center}
-\includegraphics[width=\linewidth]{comparison.pdf}
-\end{center}
-\noindent\textbf{Figure 1.} Two finite checks of the matching rules. The left panel uses natural logarithms. The right panel shows the derivative of the accumulated defect for a single binary square. Both panels use the accompanying calculation, with rounded labels.
+
+\section{Checks and reproducibility}
+\begin{table}[htbp]
+\centering
+\caption{Two finite checks of the matching rules. Left, accumulated defect for the 20-bit switch in natural logarithms. Right, the derivative of the accumulated defect for a single binary square at precision 2 and correlation 0.8. The entries are rounded.}
+\smallskip
+\begin{tabular}[t]{@{}rr@{}}\toprule
+Matched bits & Defect\\
+\midrule
+8 & 0.016\\
+14 & 0.186\\
+18 & 0.787\\
+20 & 1.386\\
+\bottomrule
+\end{tabular}\qquad
+\begin{tabular}[t]{@{}lr@{}}\toprule
+Method & Derivative\\
+\midrule
+Finite difference & 0.16407\\
+Matched weight & 0.16407\\
+Unweighted & 0.17684\\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \paragraph{Binary switch.}
 On $d$ fair signs take $K(x,y)=1-(2/3)^d+3^{-h(x,y)}$ for Hamming distance $h$. This kernel has nonnegative Walsh coefficients by product expansion. For $p=K^2/\int K^2$, put $b=1-(2/3)^d$. Averaging over the unrevealed mismatch bits gives
@@ -228,8 +253,11 @@ The two marginals are uniform. At $d=20$ direct Walsh inversion gives mutual inf
 \paragraph{Binary square.}
 For four links take density $1+\rho\prod_e x_e y_e$ relative to independent fair signs. Put $a_e=\tanh^2(\sqrt t\,z_e)$ and $u=\rho\prod_e a_e$. Summing signs gives diagonal weight $\sqrt{1+u}$ relative to the single-plane noisy output, before normalization. The posterior covariance on link $e$ is $\rho(1-a_e)^2\prod_{j\ne e}a_j/(1+u)^2$. At $\rho=0.8,t=2$ Gaussian quadrature gives $D'(t)\simeq0.16407$. Omitting the weight gives $0.17684$. The script also checks (3) for nonzero spatial momenta of a free scalar field using its exact mode covariances. These numerical tests do not sample the interacting Wilson law.
 
+\clearpage
 \paragraph{Formal scope and disclosure.}
 The Lean companion checks scalar and integral steps of (2), the generator algebra and integrated cancellation for (3), a Jensen bound for (4), a geometric sum and the detection inequality in Section 5. The kernel, gauge, differentiation and counting arguments remain on paper. This preprint and its supplements were prepared with OpenAI Codex and have not undergone independent peer review.
+
+\paragraph{Edition.} The author names follow the original manuscript. Affiliations and correspondence follow the authors' \href{https://github.com/Kohze/prescribed-graph-transport/releases/download/v0.1.0/Prescribed-Graph-Transport.pdf}{preprint of 20 December 2026}. The \href{https://github.com/Kohze/matched-plane-trace/releases/tag/v1.0.0}{original preprint and supplements} include the benchmark plots. This \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/tag/lattice-gauge-papers-2026-12-21}{edition} gives their manuscript data as a table. The computational files retain the version and verification records of the original project.
 
 \begingroup\small
 \begin{thebibliography}{2}
